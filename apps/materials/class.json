@@ -8,7 +8,7 @@
 ],
 
 "subject": [["Science(विज्ञान)","History (इतिहास)"],
-[" विज्ञान(Science)","भूगोल(Geography)"],
+[" विज्ञान(Science)","भूगोल(Geography)", इतिहास (History)],
 [" विज्ञान (Science)",""]
 
 ],
@@ -18,7 +18,9 @@
 ["आधुनिक काल में भारत का इतिहास","","3. पाठ 3"]],
 
 
-[["हमारे आस-पास के पदार्थ"," क्या हमारे आस-पास के पदार्थ शुद्ध है"," परमाणु एवं अणु","परमाणु की संरचना"," जीवन की मौलिक इकाई"," ऊतक","गति","बल तथा गति के नियम","गुरुत्वकर्षण","कार्य तथा ऊर्जा","ध्वनि","खाद्ध संसाधनों मे सुधान"],[" भारत -आकार और स्थिति","भारत का भौतिक स्वरूप","अपवाह (Drainage)","जलवायु(Climate)","प्राकृतिक वनस्पति तथा वन्य प्राणी","जनसंख्या(Population)"]],
+[["हमारे आस-पास के पदार्थ"," क्या हमारे आस-पास के पदार्थ शुद्ध है"," परमाणु एवं अणु","परमाणु की संरचना"," जीवन की मौलिक इकाई"," ऊतक","गति","बल तथा गति के नियम","गुरुत्वकर्षण","कार्य तथा ऊर्जा","ध्वनि","खाद्ध संसाधनों मे सुधान"],
+[" भारत -आकार और स्थिति","भारत का भौतिक स्वरूप","अपवाह (Drainage)","जलवायु(Climate)","प्राकृतिक वनस्पति तथा वन्य प्राणी","जनसंख्या(Population)"],
+["फ्रांसीसी क्रांति"]],
 
 
 [[" रासायनिक अभिक्रियाएं एवं समीकरण","अम्ल क्षारक एवं लवण","धातु एवं अधातु","..4","..5","नियंत्रण एंव समन्वय","जीव जनन कैसे करते है।","आनुवंशिकता एवं जैव विकास","प्रकाश : परावर्तन तथा अपवर्तन","chapter 10"],["chapter1"]]
@@ -70,8 +72,9 @@
 "https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/science/sci11.json",
 "https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/science/sci12.json"
 ],
-
-["https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo1.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo2.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo3.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo4.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo5.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo6.json"]],
+["https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo1.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo2.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo3.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo4.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo5.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/geography/geo6.json"],
+["https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/history/his1.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/history/his2.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/history/his3.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/history/his4.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/history/his5.json","https://ismilesheikh.github.io/jharreader/apps/materials/9th/objective/history/his6.json"]
+],
 
 
 
